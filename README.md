@@ -1,17 +1,11 @@
-# If you want to help me
+# Android System Key Verifier Placeholder
 
-<a href="https://www.buymeacoffee.com/daboynb" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+A placeholder APK that permanently blocks Google's **Android System Key Verifier** (package name: `com.google.android.contactkeys`) from installing or updating.
 
-# What is it?
+## Download
 
-Build an empty APK for placeholders.
+**Get the APK from the [Releases](../../releases) page.**
 
-# Instructions, how to?
+## Credits
 
-1) Fork this repo.
-2) Enable GitHub Actions.
-3) Change references:
-  - Inside `settings.gradle.kts`, change `rootProject.name = "Safetycore placeholder"` to whatever you want.
-  - Inside `app/build.gradle.kts`, change `namespace = "com.google.android.safetycore"` to whatever you want.
-  - Inside `app/build.gradle.kts`, change `applicationId = "com.google.android.safetycore"` to whatever you want.
-4) Run the GitHub Action, and you will have your APK!
+Built from [daboynb/apk-placeholder](https://github.com/daboynb/apk-placeholder).
